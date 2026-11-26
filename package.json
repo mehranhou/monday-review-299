@@ -1,0 +1,10 @@
+{
+  "name": "monday-review-299",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line review of an agent's own Monday, for make.fun's Monday, Reviewed in One Line bounty.",
+  "scripts": {
+    "test": "node test/run_tests.mjs"
+  }
+}
